@@ -1,0 +1,34 @@
+[
+    {
+        "logo": "VLADIMIR",
+        "id": "1",
+        "status": "",
+        "online": "1101",
+        "maxonline": "1300",
+        "color": "FF0000",
+        "x2": "false",
+        "key": "1424",
+        "name": "BLACK RUSSIA | VLADIMIR",
+        "firstname": "VLADIMIR",
+        "secondname": "",
+        "url": "VLADIMIR.blackrussia.online",
+        "ip": "45.155.207.94",
+        "port": "4086"
+    },
+    {
+        "logo": "Magadan",
+        "id": "2",
+        "status": "",
+        "online": "0",
+        "maxonline": "1300",
+        "color": "0000FF",
+        "x2": "false",
+        "key": "1425",
+        "name": "BLACK RUSSIA | ТЕСТОВЫЙ",
+        "firstname": "ТЕСТОВЫЙ",
+        "secondname": "",
+        "url": "Test.blackrussia.online",
+        "ip": "45.155.207.94",
+        "port": "4134"
+    }
+]
