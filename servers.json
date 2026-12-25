@@ -1,6 +1,6 @@
 [
     {
-        "logo": "VLADIMIR",
+        "logo": "YAKUTSK",
         "id": "1",
         "status": "",
         "online": "1101",
@@ -8,12 +8,12 @@
         "color": "FF0000",
         "x2": "false",
         "key": "1424",
-        "name": "BLACK RUSSIA | VLADIMIR",
-        "firstname": "VLADIMIR",
+        "name": "BLACK RUSSIA | YAKUTSK",
+        "firstname": "YAKUTSK",
         "secondname": "",
-        "url": "VLADIMIR.blackrussia.online",
-        "ip": "45.155.207.94",
-        "port": "4086"
+        "url": "YAKUTSK.blackrussia.online",
+        "ip": "188.127.241.74",
+        "port": "4147"
     },
     {
         "logo": "Magadan",
@@ -28,7 +28,7 @@
         "firstname": "ТЕСТОВЫЙ",
         "secondname": "",
         "url": "Test.blackrussia.online",
-        "ip": "45.155.207.94",
-        "port": "4134"
+        "ip": "188.127.241.74",
+        "port": "4537"
     }
 ]
